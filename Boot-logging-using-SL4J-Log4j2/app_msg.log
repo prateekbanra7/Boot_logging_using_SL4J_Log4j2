@@ -1,0 +1,5 @@
+2025-08-05 17:58:26 INFO  Starting BootLoggingUsingLog4jApplication using Java 1.8.0_202 on HP-PC with PID 5264 (E:\stsworkspace\Boot-logging-using-SL4J-Log4j2\target\classes started by HP in E:\stsworkspace\Boot-logging-using-SL4J-Log4j2)
+2025-08-05 17:58:26 INFO  No active profile set, falling back to 1 default profile: "default"
+2025-08-05 17:58:28 INFO  Started BootLoggingUsingLog4jApplication in 2.794 seconds (JVM running for 5.192)
+2025-08-05 17:58:28 INFO  Course content is choosen :: 1.HTML 2.CSS 3.JavaScript
+2025-08-05 17:58:28 INFO  Course price is ready :: 500.0
